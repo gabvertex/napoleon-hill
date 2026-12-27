@@ -7,7 +7,7 @@ It works with any agent that supports skills (Claude Code, Cursor, Codex and oth
 ## Install
 
 ```bash
-npx skills add gabrieleforestieri0912-lab/Napoleon-Hill-Skill
+npx skills add gabrieleforestieri0912-lab/napoleon-hill
 ```
 
 To install it by hand, copy `skills/napoleon-hill` into your agent's skills folder, for example `~/.claude/skills/` for Claude Code.
