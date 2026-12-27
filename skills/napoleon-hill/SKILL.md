@@ -63,6 +63,7 @@ My plan: [one line]. My first action is [action], today.
 
 - Work back from the deadline to three to five milestones, then detail only the next two weeks.
 - List the specialised knowledge the plan needs. For each item: already known, learn it (where), or find someone who has it.
+- Compare the open tasks already scheduled for those two weeks with the aim. List the ones that do not move it, say why, and propose a later date for each. Move them only after a yes.
 - Every task starts with a verb, has a date and fits in one sitting.
 - One task must be doable today, before they feel ready.
 
